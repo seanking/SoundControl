@@ -1,0 +1,354 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		145CCF0217301E3D48BDF538 /* HotKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18FEC2089DA77B08DDACB587 /* HotKey.swift */; };
+		26647BD4E9AD68869203BE0F /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45DDBB8D072A02A398443169 /* main.swift */; };
+		5C6CA4EF0E78196530DC8D1F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04314579306AA0E124CF0553 /* AppDelegate.swift */; };
+		981E2B0B4B8978A99804A090 /* SwitcherView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 932A588E587C0FBD2C58C840 /* SwitcherView.swift */; };
+		9ABC8FA6F2E9174BB266189D /* AirPlayBrowser.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD679D9D4528D2178832F34C /* AirPlayBrowser.swift */; };
+		9C52FDEB442C2236A70DA743 /* AudioDevices.swift in Sources */ = {isa = PBXBuildFile; fileRef = C74B3BB24F4936F57AB74A80 /* AudioDevices.swift */; };
+		BD2552BE958032DE513A2521 /* Switcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = C96BE7430A6099C5C301691E /* Switcher.swift */; };
+		CA30538EE52DA15B64C454C9 /* ControlCenterBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FEC65383278E9656B3CA15C /* ControlCenterBridge.swift */; };
+		F0F8C1652960A64C2F84F3F9 /* DeviceIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C094333B14EBCAF104558CB /* DeviceIcon.swift */; };
+		F1F8C50D96A04985D338EAA8 /* AppInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F71EF3700E685480489D94E /* AppInfo.swift */; };
+		F92BE230ABF2B7DF04014F2C /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 888A832497CE2DEC350B37F1 /* Settings.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		04314579306AA0E124CF0553 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		0C094333B14EBCAF104558CB /* DeviceIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceIcon.swift; sourceTree = "<group>"; };
+		18FEC2089DA77B08DDACB587 /* HotKey.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotKey.swift; sourceTree = "<group>"; };
+		33B388C12D31D8A8A88C7105 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		45DDBB8D072A02A398443169 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		4F71EF3700E685480489D94E /* AppInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppInfo.swift; sourceTree = "<group>"; };
+		4FEC65383278E9656B3CA15C /* ControlCenterBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlCenterBridge.swift; sourceTree = "<group>"; };
+		888A832497CE2DEC350B37F1 /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
+		932A588E587C0FBD2C58C840 /* SwitcherView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwitcherView.swift; sourceTree = "<group>"; };
+		AD679D9D4528D2178832F34C /* AirPlayBrowser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AirPlayBrowser.swift; sourceTree = "<group>"; };
+		C1EE58AE966E6D097DC67B05 /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
+		C74B3BB24F4936F57AB74A80 /* AudioDevices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioDevices.swift; sourceTree = "<group>"; };
+		C96BE7430A6099C5C301691E /* Switcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Switcher.swift; sourceTree = "<group>"; };
+		E5D82920A3CD0BA67F362A59 /* SoundControl.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SoundControl.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F43AB4C0A07624B7D2F3F5F5 /* SoundControl.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SoundControl.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		45B81D37F49815B9D378F77B /* App */ = {
+			isa = PBXGroup;
+			children = (
+				AD679D9D4528D2178832F34C /* AirPlayBrowser.swift */,
+				04314579306AA0E124CF0553 /* AppDelegate.swift */,
+				4F71EF3700E685480489D94E /* AppInfo.swift */,
+				C74B3BB24F4936F57AB74A80 /* AudioDevices.swift */,
+				4FEC65383278E9656B3CA15C /* ControlCenterBridge.swift */,
+				0C094333B14EBCAF104558CB /* DeviceIcon.swift */,
+				18FEC2089DA77B08DDACB587 /* HotKey.swift */,
+				33B388C12D31D8A8A88C7105 /* Info.plist */,
+				45DDBB8D072A02A398443169 /* main.swift */,
+				888A832497CE2DEC350B37F1 /* Settings.swift */,
+				F43AB4C0A07624B7D2F3F5F5 /* SoundControl.entitlements */,
+				C96BE7430A6099C5C301691E /* Switcher.swift */,
+				932A588E587C0FBD2C58C840 /* SwitcherView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		9AF57B39B2766F12425A1C38 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				C1EE58AE966E6D097DC67B05 /* Signing.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		E9D04FFC6A708E12C4BE5B5D = {
+			isa = PBXGroup;
+			children = (
+				45B81D37F49815B9D378F77B /* App */,
+				9AF57B39B2766F12425A1C38 /* Config */,
+				FF7FEE808C866180AF26C339 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FF7FEE808C866180AF26C339 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E5D82920A3CD0BA67F362A59 /* SoundControl.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2F81BA494764F585BAC98BCA /* SoundControl */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D4B203CF9E50DF73408E1E13 /* Build configuration list for PBXNativeTarget "SoundControl" */;
+			buildPhases = (
+				1D325ECC1D2CB7297C13F77B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SoundControl;
+			packageProductDependencies = (
+			);
+			productName = SoundControl;
+			productReference = E5D82920A3CD0BA67F362A59 /* SoundControl.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		635FF736C5B5B6ED9FB5DE13 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					2F81BA494764F585BAC98BCA = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 49B06559424736D37C28F3A6 /* Build configuration list for PBXProject "SoundControl" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = E9D04FFC6A708E12C4BE5B5D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FF7FEE808C866180AF26C339 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2F81BA494764F585BAC98BCA /* SoundControl */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1D325ECC1D2CB7297C13F77B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9ABC8FA6F2E9174BB266189D /* AirPlayBrowser.swift in Sources */,
+				5C6CA4EF0E78196530DC8D1F /* AppDelegate.swift in Sources */,
+				F1F8C50D96A04985D338EAA8 /* AppInfo.swift in Sources */,
+				9C52FDEB442C2236A70DA743 /* AudioDevices.swift in Sources */,
+				CA30538EE52DA15B64C454C9 /* ControlCenterBridge.swift in Sources */,
+				F0F8C1652960A64C2F84F3F9 /* DeviceIcon.swift in Sources */,
+				145CCF0217301E3D48BDF538 /* HotKey.swift in Sources */,
+				F92BE230ABF2B7DF04014F2C /* Settings.swift in Sources */,
+				BD2552BE958032DE513A2521 /* Switcher.swift in Sources */,
+				981E2B0B4B8978A99804A090 /* SwitcherView.swift in Sources */,
+				26647BD4E9AD68869203BE0F /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		089D2C598AD4131EE83B7F4C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/SoundControl.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.seanking.SoundControl;
+				PRODUCT_NAME = "Sound Control";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		1183E8D88FBB98DE8998B8FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/SoundControl.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.seanking.SoundControl.dev;
+				PRODUCT_NAME = "Sound Control-Dev";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		6AFE3679C55169C87297ABFA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C1EE58AE966E6D097DC67B05 /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		E400EB8876E734C9D4F7E8C6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C1EE58AE966E6D097DC67B05 /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		49B06559424736D37C28F3A6 /* Build configuration list for PBXProject "SoundControl" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6AFE3679C55169C87297ABFA /* Debug */,
+				E400EB8876E734C9D4F7E8C6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D4B203CF9E50DF73408E1E13 /* Build configuration list for PBXNativeTarget "SoundControl" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1183E8D88FBB98DE8998B8FD /* Debug */,
+				089D2C598AD4131EE83B7F4C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 635FF736C5B5B6ED9FB5DE13 /* Project object */;
+}
