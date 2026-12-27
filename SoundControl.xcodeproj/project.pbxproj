@@ -18,9 +18,11 @@
 		F0F8C1652960A64C2F84F3F9 /* DeviceIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C094333B14EBCAF104558CB /* DeviceIcon.swift */; };
 		F1F8C50D96A04985D338EAA8 /* AppInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F71EF3700E685480489D94E /* AppInfo.swift */; };
 		F92BE230ABF2B7DF04014F2C /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 888A832497CE2DEC350B37F1 /* Settings.swift */; };
+		A1C0FFEE00000000000000B1 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = A1C0FFEE00000000000000F1 /* AppIcon.icon */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		A1C0FFEE00000000000000F1 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		04314579306AA0E124CF0553 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		0C094333B14EBCAF104558CB /* DeviceIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceIcon.swift; sourceTree = "<group>"; };
 		18FEC2089DA77B08DDACB587 /* HotKey.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotKey.swift; sourceTree = "<group>"; };
@@ -44,6 +46,7 @@
 			children = (
 				AD679D9D4528D2178832F34C /* AirPlayBrowser.swift */,
 				04314579306AA0E124CF0553 /* AppDelegate.swift */,
+				A1C0FFEE00000000000000F1 /* AppIcon.icon */,
 				4F71EF3700E685480489D94E /* AppInfo.swift */,
 				C74B3BB24F4936F57AB74A80 /* AudioDevices.swift */,
 				4FEC65383278E9656B3CA15C /* ControlCenterBridge.swift */,
@@ -92,6 +95,7 @@
 			buildConfigurationList = D4B203CF9E50DF73408E1E13 /* Build configuration list for PBXNativeTarget "SoundControl" */;
 			buildPhases = (
 				1D325ECC1D2CB7297C13F77B /* Sources */,
+				A1C0FFEE00000000000000A1 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -131,6 +135,17 @@
 			);
 		};
 /* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A1C0FFEE00000000000000A1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1C0FFEE00000000000000B1 /* AppIcon.icon in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		1D325ECC1D2CB7297C13F77B /* Sources */ = {
