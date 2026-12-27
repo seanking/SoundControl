@@ -90,7 +90,7 @@ struct SettingsView: View {
                 set: { settings.showMenuBarIcon = $0 })) {
                 Text("Show menu bar icon")
                 if !settings.showMenuBarIcon {
-                    Text("Open Settings from the switcher with ⌘, or by opening the app again.")
+                    Text("Open Settings from the switcher with ⌘, or by opening the app again. Quit from here with ⌘Q.")
                 }
             }
             Toggle("Launch at login", isOn: Binding(
@@ -100,6 +100,13 @@ struct SettingsView: View {
                 Text(error)
                     .font(.caption)
                     .foregroundStyle(.red)
+            }
+            // The status menu's Quit item is gone when the icon is hidden, so offer it here too.
+            LabeledContent {
+                Button("Quit \(AppInfo.name)") { NSApp.terminate(nil) }
+                    .keyboardShortcut("q")
+            } label: {
+                EmptyView()
             }
         }
         .formStyle(.grouped)
