@@ -74,7 +74,7 @@ struct SettingsView: View {
                 Button(settings.isRecording ? "Press shortcut…" : settings.shortcut.displayString) {
                     settings.isRecording ? settings.stopRecording() : settings.startRecording()
                 }
-                .frame(minWidth: 110)
+                .frame(minWidth: 110, alignment: .trailing)
             }
             Toggle("Launch at login", isOn: Binding(
                 get: { settings.launchAtLogin },

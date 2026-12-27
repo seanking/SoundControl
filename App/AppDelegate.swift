@@ -40,7 +40,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         }
 
         let statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
-        statusItem.button?.image = NSImage(systemSymbolName: "speaker.wave.2.fill", accessibilityDescription: AppInfo.name)
+        statusItem.button?.image = NSImage(systemSymbolName: "hifispeaker.2.fill", accessibilityDescription: AppInfo.name)
         let menu = NSMenu()
         menu.delegate = self
         statusItem.menu = menu
