@@ -3,6 +3,7 @@ import SwiftUI
 struct SwitcherView: View {
     let model: SwitcherModel
     let onChoose: (Int) -> Void
+    let onOpenSettings: () -> Void
 
     var body: some View {
         VStack(alignment: .leading, spacing: 6) {
@@ -57,12 +58,22 @@ struct SwitcherView: View {
                     KeyHint(key: "⌫", label: "Delete")
                     KeyHint(key: "esc", label: "Clear")
                 }
+                Spacer(minLength: 0)
+                Button(action: onOpenSettings) {
+                    Image(systemName: "gearshape")
+                        .font(.system(size: 12))
+                        .foregroundStyle(.secondary)
+                        .contentShape(Rectangle())
+                }
+                .buttonStyle(.plain)
+                .help("Settings (⌘,)")
+                .accessibilityLabel("Settings")
             }
             .padding(.horizontal, 10)
             .padding(.bottom, 2)
         }
         .padding(8)
-        .frame(width: 360)
+        .frame(width: 380)
         .background(VisualEffectBackground())
         .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
         .overlay(
@@ -132,6 +143,7 @@ private struct KeyHint: View {
         }
         .font(.system(size: 11))
         .foregroundStyle(.secondary)
+        .fixedSize()
     }
 }
 

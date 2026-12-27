@@ -72,12 +72,14 @@ final class SwitcherController {
     private let panel = SwitcherPanel()
     private var hostingView: NSHostingView<SwitcherView>!
     private var keyMonitor: Any?
+    var onOpenSettings: (() -> Void)?
 
     init(audio: AudioDeviceManager) {
         self.audio = audio
-        hostingView = NSHostingView(rootView: SwitcherView(model: model) { [weak self] index in
-            self?.choose(index)
-        })
+        hostingView = NSHostingView(rootView: SwitcherView(
+            model: model,
+            onChoose: { [weak self] index in self?.choose(index) },
+            onOpenSettings: { [weak self] in self?.openSettings() }))
         panel.contentView = hostingView
         panel.onResignKey = { [weak self] in self?.hide() }
         audio.onChange = { [weak self] in self?.sync() }
@@ -145,6 +147,11 @@ final class SwitcherController {
         Task { await audio.select(output) }
     }
 
+    private func openSettings() {
+        hide()
+        onOpenSettings?()
+    }
+
     /// Excludes control characters and the private-use range AppKit uses for function keys (F1, Home…).
     private static func isTypeable(_ scalar: Unicode.Scalar) -> Bool {
         !CharacterSet.controlCharacters.contains(scalar) && !(0xF700...0xF8FF).contains(scalar.value)
@@ -174,6 +181,8 @@ final class SwitcherController {
                 move(by: -1)
             } else if flags.contains(.command) && chars == "w" {
                 hide()
+            } else if flags.contains(.command) && chars == "," {
+                openSettings()
             } else if !typing, let digit = Int(chars), chars.count == 1 {
                 choose(digit == 0 ? 9 : digit - 1)
             } else if flags.isDisjoint(with: [.command, .control]), let typed = event.characters,

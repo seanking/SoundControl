@@ -39,15 +39,33 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
             if recording { self.hotKey?.unregister() } else { self.hotKey?.register(self.settings.shortcut) }
         }
 
-        let statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
-        statusItem.button?.image = NSImage(systemSymbolName: "hifispeaker.2.fill", accessibilityDescription: AppInfo.name)
-        let menu = NSMenu()
-        menu.delegate = self
-        statusItem.menu = menu
-        self.statusItem = statusItem
+        switcher.onOpenSettings = { [weak self] in self?.showSettings() }
+
+        setStatusItemVisible(settings.showMenuBarIcon)
+        settings.onShowMenuBarIconChanged = { [weak self] visible in self?.setStatusItemVisible(visible) }
+    }
+
+    /// Opening the app again (Finder, Spotlight, Dock) shows Settings, so it's reachable without the menu bar icon.
+    func applicationShouldHandleReopen(_ sender: NSApplication, hasVisibleWindows flag: Bool) -> Bool {
+        showSettings()
+        return false
     }
 
     // MARK: Status menu
+
+    private func setStatusItemVisible(_ visible: Bool) {
+        if visible, statusItem == nil {
+            let statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
+            statusItem.button?.image = NSImage(systemSymbolName: "hifispeaker.2.fill", accessibilityDescription: AppInfo.name)
+            let menu = NSMenu()
+            menu.delegate = self
+            statusItem.menu = menu
+            self.statusItem = statusItem
+        } else if !visible, let statusItem {
+            NSStatusBar.system.removeStatusItem(statusItem)
+            self.statusItem = nil
+        }
+    }
 
     func menuNeedsUpdate(_ menu: NSMenu) {
         audio.refresh()

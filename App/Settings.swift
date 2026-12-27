@@ -6,11 +6,18 @@ import SwiftUI
 @MainActor @Observable
 final class AppSettings {
     private static let shortcutKey = "shortcut"
+    private static let showMenuBarIconKey = "showMenuBarIcon"
 
     var shortcut: Shortcut {
         didSet {
             UserDefaults.standard.set(try? JSONEncoder().encode(shortcut), forKey: Self.shortcutKey)
             onShortcutChanged?(shortcut)
+        }
+    }
+    var showMenuBarIcon: Bool {
+        didSet {
+            UserDefaults.standard.set(showMenuBarIcon, forKey: Self.showMenuBarIconKey)
+            onShowMenuBarIconChanged?(showMenuBarIcon)
         }
     }
     private(set) var isRecording = false
@@ -19,11 +26,13 @@ final class AppSettings {
 
     @ObservationIgnored var onShortcutChanged: ((Shortcut) -> Void)?
     @ObservationIgnored var onRecordingChanged: ((Bool) -> Void)?
+    @ObservationIgnored var onShowMenuBarIconChanged: ((Bool) -> Void)?
     @ObservationIgnored private var recordingMonitor: Any?
 
     init() {
         let data = UserDefaults.standard.data(forKey: Self.shortcutKey)
         shortcut = data.flatMap { try? JSONDecoder().decode(Shortcut.self, from: $0) } ?? .default
+        showMenuBarIcon = UserDefaults.standard.object(forKey: Self.showMenuBarIconKey) as? Bool ?? true
     }
 
     func setLaunchAtLogin(_ enabled: Bool) {
@@ -75,6 +84,14 @@ struct SettingsView: View {
                     settings.isRecording ? settings.stopRecording() : settings.startRecording()
                 }
                 .frame(minWidth: 110, alignment: .trailing)
+            }
+            Toggle(isOn: Binding(
+                get: { settings.showMenuBarIcon },
+                set: { settings.showMenuBarIcon = $0 })) {
+                Text("Show menu bar icon")
+                if !settings.showMenuBarIcon {
+                    Text("Open Settings from the switcher with ⌘, or by opening the app again.")
+                }
             }
             Toggle("Launch at login", isOn: Binding(
                 get: { settings.launchAtLogin },
